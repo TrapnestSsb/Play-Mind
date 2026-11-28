@@ -1,0 +1,24 @@
+{
+  "No resbaladizo": {
+    "archivo": "q_table_no_resbaladizo.npy",
+    "combinacion": "Combo A",
+    "alpha": 0.1,
+    "gamma": 0.99,
+    "decaimiento": 0.9995,
+    "episodios": 10000,
+    "semilla": 42,
+    "exito_100": 1.0,
+    "exito_1000": 1.0
+  },
+  "Resbaladizo": {
+    "archivo": "q_table_resbaladizo.npy",
+    "combinacion": "Combo A",
+    "alpha": 0.1,
+    "gamma": 0.99,
+    "decaimiento": 0.9995,
+    "episodios": 10000,
+    "semilla": 44,
+    "exito_100": 0.82,
+    "exito_1000": 0.737
+  }
+}
