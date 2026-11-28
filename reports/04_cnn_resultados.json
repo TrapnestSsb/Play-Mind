@@ -1,0 +1,20 @@
+{
+  "dataset": "FER-2013 (Kaggle msambare/fer2013)",
+  "clases": [
+    "angry",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "modo_rapido": false,
+  "imagenes_train": 19340,
+  "imagenes_validacion": 4836,
+  "imagenes_prueba": 6043,
+  "mejor_epoca": 8,
+  "f1_macro_validacion": 0.6314503321519673,
+  "exactitud_prueba": 0.6409068343537978,
+  "f1_macro_prueba": 0.6313329822475268,
+  "errores_prueba": 2170,
+  "total_prueba": 6043
+}
